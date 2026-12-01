@@ -1,0 +1,23 @@
+{
+  "no_reg": {
+    "train_acc": 1.0,
+    "val_acc": 0.8308,
+    "gap": 0.16920000000000002,
+    "final_val_loss": 0.8871209740638732,
+    "best_val_loss": 0.5122484028339386,
+    "best_epoch": 10
+  },
+  "dropout_wd": {
+    "train_acc": 0.9685,
+    "val_acc": 0.8362,
+    "gap": 0.13229999999999997,
+    "final_val_loss": 0.5258084654808044,
+    "best_val_loss": 0.49216066002845765,
+    "best_epoch": 15
+  },
+  "early_stopping": {
+    "stopped_epoch": 15,
+    "restored_val_loss": 0.5122484028339386,
+    "val_acc": 0.8162
+  }
+}
